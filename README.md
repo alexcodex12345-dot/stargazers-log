@@ -1,2 +1,2 @@
 # stargazers-log
-mu-first-project
+my-test
