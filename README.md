@@ -1,2 +1,2 @@
 # stargazers-log
-my-test ja
+my-test j
